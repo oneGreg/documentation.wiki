@@ -1,5 +1,7 @@
 Welcome to the documentation wiki!
 
+Example of a link [schemaspy](schemaspy)
+
 ## download github repository as zip file
 
 ```
