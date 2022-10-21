@@ -1,8 +1,13 @@
 ## Document a database schema
 ### download
-schemaspy-6.1.0.jar
-mysql-connector-java-8.0.30.jar 
 
+**schemaspy-6.1.0.jar**
+https://github.com/schemaspy/schemaspy/releases/download/v6.1.0/schemaspy-6.1.0.jar
+
+**mysql-connector-java-8.0.30.jar** 
+https://downloads.mysql.com/archives/get/p/3/file/mysql-connector-java-8.0.30.zip
+
+or go to https://dev.mysql.com/downloads/connector/j/
 ### execute
 ```
 # read more at https://schemaspy.readthedocs.io/en/latest/configuration/commandline.html#commandline
