@@ -21,3 +21,18 @@ sudo cp ~/.ssh/id_rsa.pub user@host:~/git-server/keys
 ```
 docker restart <container>
 ```
+
+
+## using docker compose
+docker-compose.yml
+```
+version: '3.3'
+services:
+    git-server-docker:
+        ports:
+            - '2222:22'
+        volumes:
+            - '~/git-server/keys:/git-server/keys'
+            - '~/git-server/repos:/git-server/repos'
+        image: jkarlos/git-server-docker
+```
