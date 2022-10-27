@@ -20,11 +20,14 @@ sudo cp ~/.ssh/id_rsa.pub user@host:~/git-server/keys
 
 ```
 docker restart <container>
+
+ssh git@localhost -p 2222
+
 ```
 
 
 ## using docker compose
-docker-compose.yml
+docker-compose.yml create by using [https://www.composerize.com/](https://www.composerize.com/)
 ```
 version: '3.3'
 services:
