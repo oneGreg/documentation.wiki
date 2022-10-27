@@ -32,6 +32,7 @@ docker-compose.yml create by using [https://www.composerize.com/](https://www.co
 version: '3.3'
 services:
     git-server-docker:
+        container_name: git-server
         ports:
             - '2222:22'
         volumes:
