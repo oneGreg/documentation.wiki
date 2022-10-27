@@ -1,10 +1,23 @@
-see [https://linuxhint.com/setup_git_http_server_docker/](https://linuxhint.com/setup_git_http_server_docker/)
+see [https://hub.docker.com/r/jkarlos/git-server-docker/](https://hub.docker.com/r/jkarlos/git-server-docker/)
 
 ```
 mkdir -p ~/docker/gitserver/{repos,etc}
-touch ~/docker/gitserver/etc/git.conf
-touch ~/docker/gitserver/etc/git-create-repo.sh
 
-touch ~/docker/gitserver/gitserver.Dockerfile
-touch ~/docker/gitserver/docker-compose.yaml
+docker run -d -p 2222:22 -v ~/git-server/keys:/git-server/keys -v ~/git-server/repos:/git-server/repos jkarlos/git-server-docker
+docker ps
+
+```
+
+### SSH Keys
+generate a pair of keys in client machine:
+```
+ssh-keygen -t rsa
+```
+copy to the volume
+```
+sudo cp ~/.ssh/id_rsa.pub user@host:~/git-server/keys
+```
+
+```
+docker restart <container>
 ```
