@@ -33,20 +33,16 @@
 |---| ---| ---| ---|
 |columns|array|[]|Holder for column definition array|
 |columnDefaults|object|{}|define any default options that should be applied to all columns|
-|autoColumns|boolean|false|Automatically generate column definitions for the table based on the 
-structure of the first row of data|
-|autoColumnsDefinitions|function/array/object|false|Manipulate the automatically generated column 
-definitions|
+|autoColumns|boolean|false|Automatically generate column definitions for the table based on the structure of the first row of data|
+|autoColumnsDefinitions|function/array/object|false|Manipulate the automatically generated column definitions|
 |layout|string|"fitData"|Layout mode for the table columns|
 |layoutColumnsOnNewData|boolean|false|Change column widths to match data when loaded into table
-|responsiveLayout|boolean|false|Automatically hide/show columns to fit the width of the Tabulator 
-element|
+|responsiveLayout|boolean|false|Automatically hide/show columns to fit the width of the Tabulator element|
 |responsiveLayoutCollapseStartOpen|boolean|true|show collapsed column list|
 |responsiveLayoutCollapseUseFormatters|boolean|true|use formatters in collapsed column lists|
 |responsiveLayoutCollapseFormatter|function||create contents of collapsed column list|
 |movableColumns|boolean|false|Allow users to move and reorder columns|
-|columnHeaderVertAlign|string|top|Vertical alignment for contents of column header (used in column 
-grouping)|
+|columnHeaderVertAlign|string|top|Vertical alignment for contents of column header (used in column grouping)|
 |scrollToColumnPosition|string|"left"|Default column position after scrollToColumn|
 |scrollToColumnIfVisible|boolean|false|Allow currently visible columns to be scrolled to
 |columnCalcs|string/boolean|true|Where to show column calcs in table|
@@ -60,8 +56,7 @@ grouping)|
 |rowHeight|integer|null|Set fixed height for rows|
 |rowFormatter|function/boolean|false|Function to alter layout of rows|
 |rowFormatterPrint|function/boolean|null|Function to alter layout of rows when printed|
-|rowFormatterClipboard|function/boolean|null|Function to alter layout of rows when copied to the 
-clipboard|
+|rowFormatterClipboard|function/boolean|null|Function to alter layout of rows when copied to the clipboard|
 |rowFormatterHtmlOutput|function/boolean|null|Function to alter layout of rows when the getHtml formatter is called|
 |addRowPos|string|"bottom"|The position in the table for new rows to be added, "bottom" or "top"|
 |selectable|boolean/integer/string|"highlight"|Enable/Disable row selection|
@@ -87,22 +82,12 @@ received|
 |data|array|[]|Array to hold data that should be loaded on table creation|
 |ajaxURL|string/boolean|false|URL for remote Ajax data loading|
 |ajaxParams|object|{}|Parameters to be passed to remote Ajax data loading request|
-|ajaxConfig|string/object|"GET"|The HTTP request type for Ajax requests or config object for the 
-request|
+|ajaxConfig|string/object|"GET"|The HTTP request type for Ajax requests or config object for the request|
 |ajaxContentType|string/object|"form"|set the content encoding for the json request|
 |ajaxURLGenerator|function|false|callback function to generate request URL|
 |ajaxRequestFunc|function|false|callback function to replace inbuilt ajax request functionality|
-|dataSendParams|object|{|Lookup list to link fields expected by the server to their function
-"page":"page",
-"size":"size",
-"sorters":"sorters",
-"filters":"filters",
-}
-|dataReceiveParams|object|{|Lookup list to link expected data feilds from the server to their function
-"current_page":"current_page",
-"last_page":"last_page",
-"data":"data",
-}|
+|dataSendParams|object|{|Lookup list to link fields expected by the server to their function"page":"page","size":"size","sorters":"sorters","filters":"filters",}
+|dataReceiveParams|object|{|Lookup list to link expected data feilds from the server to their function "current_page":"current_page","last_page":"last_page","data":"data",|
 |filterMode|string|"local"|Send filter config to server instead of processing locally|
 |sortMode|string|"local"|Send sorter config to server instead of processing locally|
 |progressiveLoad|boolean|false|Progressively load data into the table in chunks|
@@ -182,10 +167,8 @@ selectors|
 |persistence|boolean/object|false|Define which table data should be persisted|
 |persistenceID|string|null|ID tag used to identify persistent storage information|
 |persistenceMode|boolean/string|true|Store persistence information in a cookie or localStorage|
-|persistenceReaderFunc|function|null|Override persistence reader functionality to read from custom 
-package|
-|persistenceWriterFunc|function|null|Override persistence writer functionality to write to custom 
-package|
+|persistenceReaderFunc|function|null|Override persistence reader functionality to read from custom package|
+|persistenceWriterFunc|function|null|Override persistence writer functionality to write to custom package|
 
 ## Clipboard
 |Option|Data Type|Default Value|Description|
