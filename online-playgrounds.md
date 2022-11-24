@@ -3,3 +3,13 @@
 
 ## Online Php  playground
 [https://onlinephp.io/](https://onlinephp.io/)
+
+
+## Online diagram  (like dia)
+https://www.diagrammeditor.de/
+
+## Mermaid Live Editor: Online FlowChart & Diagrams Editor
+[https://mermaid.live/](https://mermaid.live/)
+## Mindmap editor
+[https://my-mind.github.io/](https://my-mind.github.io/)
+
