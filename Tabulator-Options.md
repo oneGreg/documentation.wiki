@@ -123,15 +123,14 @@ You can set initial sorters, specifying what sort should be applied when data is
 |headerSortElement|string|"<div class='tabulator-arrow'></div>"|set the column header sort icon|
 |headerSortClickElement|string|"header"|set which header element triggers a sort when clicked
 
-##Filtering
+## Filtering
 You can set initial filters to be applied to the table.
 
 |Option|Data Type|Default Value|Description|
 |---| ---| ---| ---|
 |initialFilter|array|[]|Array of filters to be applied on load.|
 |initialHeaderFilter|array|[]|Array of initial values for header filters.|
-|headerFilterLiveFilterDelay|integer|300|Number of milliseconds to wait after a keystroke before 
-triggering a header filter.|
+|headerFilterLiveFilterDelay|integer|300|Number of milliseconds to wait after a keystroke before triggering a header filter.|
 
 ## Row Grouping
 
