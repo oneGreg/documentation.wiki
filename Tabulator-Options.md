@@ -1,5 +1,5 @@
-### Tabulator Options
-
+## Tabulator Options
+### General Table Configuration
 |Option | Data Type | Default Value | Description|
 |---| ---| ---| ---|
 |height| string/int| false| Sets the height of the containing element, can be set to any valid height css value. If set to false (the default), the height of the table will resize to fit the table data.|
