@@ -62,8 +62,7 @@ grouping)|
 |rowFormatterPrint|function/boolean|null|Function to alter layout of rows when printed|
 |rowFormatterClipboard|function/boolean|null|Function to alter layout of rows when copied to the 
 clipboard|
-|rowFormatterHtmlOutput|function/boolean|null|Function to alter layout of rows when the getHtml 
-formatter is called|
+|rowFormatterHtmlOutput|function/boolean|null|Function to alter layout of rows when the getHtml formatter is called|
 |addRowPos|string|"bottom"|The position in the table for new rows to be added, "bottom" or "top"|
 |selectable|boolean/integer/string|"highlight"|Enable/Disable row selection|
 |selectableRollingSelection|boolean|true|Allow rolling selection|
@@ -119,9 +118,15 @@ request|
 When loading data, Tabulator can display a loading overlay over the table. This consists of a modal background and a loader element. The loader element can be set globally in the options and should be specified as a div with a display style of inline-block.
 Default loader element
 ```
-<div style='display:inline-block; border:4px solid #333; border-radius:10px; background:#fff; font-weight:bold; font-size:16px; color:#000; padding:10px 20px;'>Loading Data</div>
+
+<div style='display:inline-block; border:4px solid #333;
+ border-radius:10px; background:#fff; font-weight:bold; 
+ font-size:16px; color:#000; padding:10px 20px;'>Loading Data</div>
 Default loader error element
-<div style='display:inline-block; border:4px solid #D00; border-radius:10px; background:#fff; font-weight:bold; font-size:16px; color:#590000; padding:10px 20px;'>Loading Error</div>
+<div style='display:inline-block; border:4px solid #D00; 
+  border-radius:10px; background:#fff; font-weight:bold;
+  font-size:16px; color:#590000; padding:10px 20px;'>Loading Error</div>
+
 ```
 ## Sorting
 You can set initial sorters, specifying what sort should be applied when data is first loaded into the table.
@@ -242,6 +247,7 @@ toggle button|
 ## Finding Tables
 When you first create a table, the constuctor function returns the instance of that table to a 
 variable:
+
 ```
 var table = new Tabulator("#example-table", {
     height:"300px", //set the table height option
@@ -252,40 +258,30 @@ stored in.
 The good news is that Tabulator keeps track of all tables that it creates and you can use 
 the findTable function on the Tabulator class to lookup the table object for any existing table using the element they were created on.
 The findTable function will accept a valid CSS selector string or a DOM node for the table as its first argument.
-
-var table = Tabulator.findTable("#example-table")[0]; // find table object for table with id of 
-
+```
+// find table object for table with id of 
+var table = Tabulator.findTable("#example-table")[0]; 
 example-table
+```
 The findTable function will return an array of matching tables. If no match is found it will 
-
 return false
 
 ## Default Options
-If you pass the same setup options to your Tabulator constructor object into every table you build on a 
-
-page, then you can simplify your table setup process by setting these globally for all tables.
-
-You can do this by setting the options on the defaultOptions object on the Tabulator class, these will 
-
-then automatically apply to any new Tabulator's unless the value is overwritten in a specific tables 
-
-construction object when you create a new table.
-
+If you pass the same setup options to your Tabulator constructor object into every table you build on a page, then you can simplify your table setup process by setting these globally for all tables.
+You can do this by setting the options on the defaultOptions object on the Tabulator class, these will then automatically apply to any new Tabulator's unless the value is overwritten in a specific tables construction object when you create a new table.
 For example the below code will cause all Tabulators to have movable rows by default and set the 
+layout mode to fitColumns.
 
-lauyout mode to fitColumns.
+```
 Tabulator.defaultOptions.movableRows = true;
 Tabulator.defaultOptions.layout = "fitColumns";
-
-These options must be set on Tabulator after it has been included in your project but before any tables 
-
-are instantiated.
+```
+These options must be set on Tabulator after it has been included in your project but before any tables are instantiated.
 
 ## Overriding Default Options
-If you define an option in your defaultOptions object then it is possible to override it on a specific 
-
-table by including the replacement for that option in the table constructor:
+If you define an option in your defaultOptions object then it is possible to override it on a specific table by including the replacement for that option in the table constructor:
+```
 //Set Default option for all tables
 Tabulator.defaultOptions.layout = "fitColumns";
-
+```
 
