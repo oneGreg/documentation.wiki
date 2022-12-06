@@ -4,6 +4,8 @@
 ## Online Php  playground
 [https://onlinephp.io/](https://onlinephp.io/)
 
+## Online typescript playground
+[https://www.typescriptlang.org/play](link)
 
 ## Online diagram  (like dia)
 https://www.diagrammeditor.de/
