@@ -1,3 +1,15 @@
+
+https://github.com/arminkz/BluetoothChat.git
+
+Einrichten einer RFCOMM seriellen Schnittstelle unter Linux
+http://www.koehlers.de/wiki/doku.php?id=pc:bluetooth
+
+https://www.javaguides.net/2019/07/javafx-jdbc-mysql-tutorial.html
+https://github.com/RameshMF/javafx-registration-form-mysql-tutorial.git
+
+https://www.swtestacademy.com/database-operations-javafx/
+https://github.com/swtestacademy/javafxexample.git
+
 https://github.com/lusalome/javafx-ensemble8
 https://github.com/Oliver-Loeffler/FXSamples
 https://www.sosy-lab.org/Teaching/2018-WS-SEP/slides/12-javafx.pdf
